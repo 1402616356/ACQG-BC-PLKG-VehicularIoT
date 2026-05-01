@@ -12,8 +12,3 @@ This repository contains the official MATLAB implementation of the paper:
 ## Requirements
 - MATLAB R2023a or later
 - Statistics and Machine Learning Toolbox (for `ksdensity`)
-
-## Usage
-1. Place `RSF1_Car4_high_fencha_CSI.mat` in the root directory.
-2. Run `main.m`.
-3. Check the generated plots and console output for performance results.
