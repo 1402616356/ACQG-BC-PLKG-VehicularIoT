@@ -1,4 +1,4 @@
-# ACQG-BC-PLKG-VehicularIoT
+# ACQG-BC
 
 This repository contains the official MATLAB implementation of the paper: 
 **"A Bidirectional Cooperative Adaptive Quantization-Based Physical Layer Key Generation Scheme for Vehicular IoT"**.
